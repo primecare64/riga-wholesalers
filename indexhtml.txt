@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b32">
+<title>Riga Wholesalers | Suneka</title>
+<style>
+:root {
+  --green:#123b32;
+  --green2:#1c5948;
+  --gold:#e9b957;
+  --cream:#f8f6ef;
+  --ink:#1d2925;
+  --muted:#68756f;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:var(--cream)}
+a{text-decoration:none;color:inherit}
+header{background:var(--green);color:white;position:sticky;top:0;z-index:10}
+.nav{max-width:1150px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:21px;font-weight:800;letter-spacing:.4px}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:24px;align-items:center;font-size:14px}
+nav a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;border:0;color:white;font-size:25px}
+.preview{background:#fff3d9;color:#73511b;text-align:center;padding:9px 14px;font-size:12px;font-weight:700}
+.hero{background:linear-gradient(120deg,#123b32,#23624c);color:white;padding:85px 22px 90px}
+.hero-inner{max-width:1150px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.06;margin:18px 0}
+.hero p{color:#e2ebe5;font-size:17px;line-height:1.7;max-width:570px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 21px;border-radius:7px;font-weight:700;font-size:14px;border:1px solid transparent;cursor:pointer}
+.primary{background:var(--gold);color:#26372e}
+.outline{border-color:#ffffff88;color:white}
+.hero-art{min-height:300px;border:1px solid #ffffff33;border-radius:18px;background:linear-gradient(145deg,#ffffff1c,#ffffff08);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}
+.hero-art .symbol{font-size:90px}
+.hero-art h2{font-size:23px;margin:10px 0}
+.hero-art p{font-size:13px}
+section{padding:72px 22px}
+.container{max-width:1150px;margin:auto}
+.section-heading{text-align:center;max-width:650px;margin:0 auto 38px}
+.section-heading .eyebrow{color:var(--green2)}
+h2{font-size:clamp(27px,4vw,38px);margin:12px 0}
+.section-heading p{color:var(--muted);line-height:1.7}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.category{background:white;border-radius:13px;padding:26px;border:1px solid #e8e7df;transition:.2s}
+.category:hover{transform:translateY(-4px);box-shadow:0 12px 30px #193b2912}
+.category .emoji{font-size:35px}
+.category h3{margin:15px 0 8px}
+.category p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.note{margin-top:25px;padding:15px 18px;border-radius:8px;background:#fff3d9;color:#72551e;font-size:13px;line-height:1.6}
+.bulk{background:#e9eee8}
+.bulk-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:start}
+.bulk-copy p{line-height:1.8;color:var(--muted)}
+.benefit{display:flex;gap:12px;margin:22px 0}
+.benefit span{font-size:22px}
+form{background:white;padding:28px;border-radius:13px;box-shadow:0 10px 30px #173d2510}
+label{display:block;font-weight:700;font-size:13px;margin:15px 0 7px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d8ded8;border-radius:6px;font:inherit;background:white}
+textarea{min-height:100px;resize:vertical}
+form button{width:100%;margin-top:20px;background:var(--green);color:white;border:0}
+.contact{background:var(--green);color:white}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.contact p{color:#d9e5dc;line-height:1.8}
+.contact-card{background:#ffffff12;border:1px solid #ffffff2b;padding:25px;border-radius:12px}
+.contact-card p{margin:12px 0}
+.contact-card strong{color:var(--gold)}
+footer{background:#0c2923;color:#cbd7d0;text-align:center;padding:24px;font-size:12px;line-height:1.7}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#20b85a;color:white;padding:14px 19px;border-radius:40px;font-weight:700;box-shadow:0 5px 20px #0003;z-index:20}
+@media(max-width:760px){
+ nav{display:none;position:absolute;top:62px;left:0;right:0;background:var(--green);padding:20px;flex-direction:column;align-items:flex-start}
+ nav.open{display:flex}
+ .menu-btn{display:block}
+ .hero-inner,.bulk-grid,.contact-grid{grid-template-columns:1fr}
+ .hero{padding:60px 22px}
+ .hero-art{min-height:220px}
+ .categories{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){.categories{grid-template-columns:1fr}.nav{padding:15px}.whatsapp{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+
+<div class="preview">
+  PRIVATE WEBSITE CONCEPT PREVIEW BY BIZFLOW AFRICA · NOT AN OFFICIAL BUSINESS WEBSITE
+</div>
+
+<header>
+  <div class="nav">
+    <a href="#" class="logo">RIGA <span>WHOLESALERS</span></a>
+    <button class="menu-btn" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Open menu">?</button>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#bulk">Bulk Enquiries</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Your wholesale shopping destination</div>
+      <h1>Stock Your Business. Shop With Confidence.</h1>
+      <p>A convenient way for retailers, shop owners and households to enquire about general merchandise and wholesale goods in Suneka.</p>
+      <div class="actions">
+        <a class="btn primary" href="#categories">Explore Categories</a>
+        <a class="btn outline" href="https://wa.me/254700254270" target="_blank">WhatsApp Enquiry</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div>
+        <div class="symbol">???</div>
+        <h2>Wholesale Made Easier</h2>
+        <p>Explore product categories and send your bulk enquiry directly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="categories">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Explore our catalogue</div>
+      <h2>Product Categories</h2>
+      <p>Discover the types of goods you can enquire about. Specific products, brands and availability should be confirmed directly with Riga Wholesalers.</p>
+    </div>
+    <div class="categories">
+      <article class="category">
+        <div class="emoji">??</div>
+        <h3>Cleaning & Home Care</h3>
+        <p>Household cleaning and home-care product category.</p>
+      </article>
+      <article class="category">
+        <div class="emoji">???</div>
+        <h3>Kitchen & Tableware</h3>
+        <p>Kitchen essentials, utensils and tableware category.</p>
+      </article>
+      <article class="category">
+        <div class="emoji">??</div>
+        <h3>Storage & Plasticware</h3>
+        <p>Storage solutions and everyday household items.</p>
+      </article>
+      <article class="category">
+        <div class="emoji">??</div>
+        <h3>Personal Care</h3>
+        <p>Personal-care and everyday-use product category.</p>
+      </article>
+      <article class="category">
+        <div class="emoji">??</div>
+        <h3>Shop & Packaging Supplies</h3>
+        <p>Packaging and general shop-supply category.</p>
+      </article>
+      <article class="category">
+        <div class="emoji">??</div>
+        <h3>General Household Goods</h3>
+        <p>Other household and general merchandise enquiries.</p>
+      </article>
+    </div>
+    <div class="note">
+      Catalogue concept only: these are suggested categories, not a verified inventory. Product selection, brands, prices and stock availability must be confirmed by the business.
+    </div>
+  </div>
+</section>
+
+<section class="bulk" id="bulk">
+  <div class="container bulk-grid">
+    <div class="bulk-copy">
+      <div class="eyebrow">For retailers and business buyers</div>
+      <h2>Planning a Bulk Purchase?</h2>
+      <p>Send your requirements directly to Riga Wholesalers. Share the items you need, quantities and location so the business can respond to your enquiry.</p>
+      <div class="benefit"><span>?</span><div><strong>Convenient enquiries</strong><br>Send your request from your phone.</div></div>
+      <div class="benefit"><span>?</span><div><strong>Business-focused</strong><br>Designed with retailers and shop owners in mind.</div></div>
+      <div class="benefit"><span>?</span><div><strong>Direct communication</strong><br>Continue your enquiry through WhatsApp.</div></div>
+    </div>
+    <form id="bulkForm">
+      <h3>Send a Bulk Enquiry</h3>
+      <label for="name">Your name / Business name</label>
+      <input id="name" required placeholder="Enter your name or business">
+      <label for="phone">Your phone number</label>
+      <input id="phone" required placeholder="Enter your phone number">
+      <label for="buyer">Buyer type</label>
+      <select id="buyer">
+        <option>Retail shop</option>
+        <option>Mini-mart / supermarket</option>
+        <option>Institution / organisation</option>
+        <option>Individual buyer</option>
+        <option>Other business</option>
+      </select>
+      <label for="items">Items and quantities required</label>
+      <textarea id="items" required placeholder="Describe the products and quantities you need"></textarea>
+      <label for="location">Your location</label>
+      <input id="location" placeholder="Town / area">
+      <button class="btn" type="submit">Send Enquiry on WhatsApp ?</button>
+      <p style="font-size:11px;color:#718078;line-height:1.5">This sends an enquiry only. It does not confirm an order, price, stock or delivery.</p>
+    </form>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <div class="eyebrow">Get in touch</div>
+      <h2>Let's Talk Wholesale.</h2>
+      <p>Contact Riga Wholesalers to ask about products, availability and wholesale enquiries.</p>
+    </div>
+    <div class="contact-card">
+      <p>?? <strong>Location</strong><br>Asumbi Junction, opposite Sons Joylab Chemist, Suneka Town.</p>
+      <p>?? <strong>Phone / WhatsApp</strong><br>0700 254 270</p>
+      <a class="btn primary" href="https://wa.me/254700254270" target="_blank">Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>Riga Wholesalers — Private Concept Preview</strong><br>
+  Website concept designed by Bizflow Africa Digital Solutions.<br>
+  This preview is not an official website or an endorsement by Riga Wholesalers.
+</footer>
+
+<a class="whatsapp" href="https://wa.me/254700254270" target="_blank">? WhatsApp</a>
+
+<script>
+document.getElementById("bulkForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const buyer = document.getElementById("buyer").value;
+  const items = document.getElementById("items").value.trim();
+  const location = document.getElementById("location").value.trim();
+
+  const message =
+    "Hello Riga Wholesalers. I would like to make a bulk enquiry.%0A%0A" +
+    "Name / Business: " + encodeURIComponent(name) + "%0A" +
+    "My phone: " + encodeURIComponent(phone) + "%0A" +
+    "Buyer type: " + encodeURIComponent(buyer) + "%0A" +
+    "Items and quantities: " + encodeURIComponent(items) + "%0A" +
+    "Location: " + encodeURIComponent(location);
+
+  window.open("https://wa.me/254700254270?text=" + message, "_blank");
+});
+</script>
+</body>
+</html>
