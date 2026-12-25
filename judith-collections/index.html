@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172d27">
+<meta name="description" content="Judith Collections footwear catalogue concept preview in Suneka, Kisii County. Enquire about footwear and bulk orders on WhatsApp.">
+<title>Judith Collections | Footwear Catalogue</title>
+<style>
+:root{--forest:#172d27;--forest2:#29483d;--sand:#f3eee5;--paper:#fffdf9;--gold:#c79a58;--ink:#202923;--muted:#68736c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--sand);color:var(--ink);font-family:Inter,Arial,sans-serif}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}
+.preview{background:#f8e7c6;color:#62471f;text-align:center;padding:9px 15px;font-size:11px;font-weight:800;letter-spacing:.08em}
+header{background:var(--forest);color:#fff;position:sticky;top:0;z-index:20}.nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:23px;letter-spacing:.03em;font-weight:bold}.brand span{color:#e5bd80}.navlinks{display:flex;gap:26px;font-size:13px}.navlinks a:hover{color:#e5bd80}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:5px;padding:13px 19px;font-size:13px;font-weight:800}.navcta,.gold{background:var(--gold);color:#1b2d25}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+.hero{background:var(--forest);color:#fff;padding:64px 24px 78px}.hero-inner{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{color:#d8b47b;font-size:11px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,70px);line-height:1.02;font-weight:500;margin:20px 0}.hero p{color:#d7e0da;line-height:1.8;font-size:16px;max-width:540px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.ghost{border:1px solid #ffffff66;color:#fff}.hero-photo{height:430px;border-radius:5px;overflow:hidden;position:relative}.hero-photo img{width:100%;height:100%;object-fit:cover}.hero-photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#0b211b99)}.photo-note{position:absolute;z-index:1;bottom:22px;left:22px;color:white;font-family:Georgia,serif;font-size:25px}
+section{padding:76px 24px}.wrap{max-width:1180px;margin:auto}.intro{text-align:center;max-width:700px;margin:0 auto 38px}.intro h2,.bulk-copy h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,4vw,46px);margin:12px 0}.intro p{color:var(--muted);line-height:1.8}.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--paper);border:1px solid #e5ded2;overflow:hidden}.card img{width:100%;height:235px;object-fit:cover;display:block;transition:transform .4s}.card:hover img{transform:scale(1.04)}.card-copy{padding:20px}.card h3{font-family:Georgia,serif;font-size:23px;font-weight:500;margin:0 0 8px}.card p{color:var(--muted);font-size:13px;line-height:1.65;margin:0 0 15px}.card button{background:none;border:0;color:#79572b;font-weight:800;font-size:12px;padding:0;cursor:pointer}.tag{display:inline-block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8a693b;font-weight:800;margin-bottom:9px}
+.callout{background:#e8dfd0;padding:20px 24px;margin-top:24px;color:#635b4e;font-size:12px;line-height:1.7}
+.bulk{background:#e6e9e2}.bulk-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:start}.bulk-copy p{color:var(--muted);line-height:1.8}.bullets{margin-top:26px;display:grid;gap:15px}.bullet{display:flex;gap:12px;align-items:flex-start;font-size:14px}.bullet b{display:block;margin-bottom:4px}.bullet i{font-style:normal;color:#9a743e;font-size:19px}
+form{background:var(--paper);padding:28px;border:1px solid #deded4;box-shadow:0 12px 35px #172d2710}form h3{font-family:Georgia,serif;font-size:26px;font-weight:500;margin:0 0 8px}form>p{font-size:12px;color:var(--muted);line-height:1.6}label{display:block;font-size:12px;font-weight:800;margin:16px 0 7px}input,select,textarea{width:100%;padding:13px;border:1px solid #d9d8cf;background:white;border-radius:3px;color:var(--ink)}textarea{min-height:105px;resize:vertical}form button{width:100%;border:0;margin-top:20px;cursor:pointer}.contact{background:var(--forest);color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.contact p{color:#d5dfd8;line-height:1.8}.contact-box{border:1px solid #ffffff35;padding:27px}.contact-box strong{color:#e5bd80}.contact-box p{margin:9px 0}footer{background:#0d1d18;color:#c5d0c9;text-align:center;padding:25px;font-size:11px;line-height:1.8}.float{position:fixed;right:20px;bottom:20px;z-index:30;background:#20b85a;color:white;border-radius:50px;padding:14px 18px;font-size:13px;font-weight:800;box-shadow:0 6px 20px #0003}
+@media(max-width:800px){.hero-inner,.bulk-grid,.contact-grid{grid-template-columns:1fr}.hero-photo{height:330px}.categories{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:60px;left:0;right:0;background:var(--forest);padding:22px;flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.navcta{display:none}}
+@media(max-width:520px){.categories{grid-template-columns:1fr}.hero{padding-top:48px}.hero-photo{height:270px}.nav{padding:14px 18px}.brand{font-size:19px}section{padding:58px 18px}}
+</style>
+</head>
+<body>
+<div class="preview">PRIVATE CONCEPT PREVIEW BY BIZFLOW AFRICA · NOT AN OFFICIAL BUSINESS WEBSITE</div>
+<header><div class="nav">
+<a class="brand" href="#home">JUDITH <span>COLLECTIONS</span></a>
+<button class="menu" aria-label="Toggle menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+<nav class="navlinks"><a href="#home">Home</a><a href="#catalogue">Footwear</a><a href="#bulk">Bulk Enquiries</a><a href="#contact">Contact</a></nav>
+<a class="navcta" href="#bulk">Enquire Now</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">Footwear · Wholesale & Retail Enquiries</div>
+<h1>Step Into<br>Everyday Style.</h1>
+<p>A footwear catalogue concept for Judith Collections in Suneka. Explore sample footwear categories and send an enquiry for the styles, sizes and quantities you need.</p>
+<div class="hero-actions"><a class="btn gold" href="#catalogue">Explore Footwear</a><a class="btn ghost" href="https://wa.me/254795135765" target="_blank" rel="noopener">WhatsApp Us</a></div></div>
+<div class="hero-photo"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=85" alt="Red athletic sneaker, illustrative footwear photo"><div class="photo-note">Find your next favourite pair.</div></div>
+</div></section>
+<section id="catalogue"><div class="wrap">
+<div class="intro"><div class="eyebrow">Explore the catalogue</div><h2>Footwear for Every Step</h2><p>Browse illustrative footwear categories. Ask Judith Collections directly about actual designs, sizes, brands, prices and availability.</p></div>
+<div class="categories">
+<article class="card"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Sport sneaker category example" loading="lazy"><div class="card-copy"><span class="tag">Active style</span><h3>Sneakers & Sports Shoes</h3><p>Casual sneakers and sporty footwear category examples.</p><button onclick="chooseCategory('Sneakers & Sports Shoes')">Enquire about this category →</button></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85" alt="Women's footwear category example" loading="lazy"><div class="card-copy"><span class="tag">Everyday elegance</span><h3>Ladies' Shoes</h3><p>Sample category for flats, heels and everyday ladies' footwear.</p><button onclick="chooseCategory('Ladies Shoes')">Enquire about this category →</button></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1614252369475-531찾?auto=format&fit=crop&w=900&q=85" alt="Men's footwear category example" loading="lazy"><div class="card-copy"><span class="tag">Smart essentials</span><h3>Men's Shoes</h3><p>Sample category for formal, casual and everyday men's shoes.</p><button onclick="chooseCategory('Mens Shoes')">Enquire about this category →</button></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=85" alt="Children's footwear category example" loading="lazy"><div class="card-copy"><span class="tag">Growing feet</span><h3>Children's Shoes</h3><p>Sample category for school, casual and children's footwear.</p><button onclick="chooseCategory('Childrens Shoes')">Enquire about this category →</button></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=900&q=85" alt="Sandals category example" loading="lazy"><div class="card-copy"><span class="tag">Easy comfort</span><h3>Sandals & Slippers</h3><p>Illustrative category for open shoes and relaxed everyday footwear.</p><button onclick="chooseCategory('Sandals & Slippers')">Enquire about this category →</button></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85" alt="Fashion footwear category example" loading="lazy"><div class="card-copy"><span class="tag">More to explore</span><h3>Fashion & Occasion Shoes</h3><p>Sample category for special-occasion and fashion footwear enquiries.</p><button onclick="chooseCategory('Fashion & Occasion Shoes')">Enquire about this category →</button></div></article>
+</div>
+<div class="callout">Photo and catalogue note: images are illustrative references, not verified photographs of Judith Collections' products. The owner should confirm actual categories, brands, sizes, stock, prices and any wholesale terms before this preview becomes a production website.</div>
+</div></section>
+<section class="bulk" id="bulk"><div class="wrap bulk-grid">
+<div class="bulk-copy"><div class="eyebrow">For retailers & individual buyers</div><h2>Need a Few Pairs or a Bulk Order?</h2><p>Share the footwear category, sizes and quantities you are looking for. Your enquiry will open in WhatsApp so you can continue the conversation directly.</p>
+<div class="bullets"><div class="bullet"><i>01</i><div><b>Choose a category</b>Tell us the style of footwear you need.</div></div><div class="bullet"><i>02</i><div><b>Share sizes and quantities</b>Include the sizes and number of pairs requested.</div></div><div class="bullet"><i>03</i><div><b>Send your enquiry</b>Confirm prices and availability directly with the business.</div></div></div></div>
+<form id="orderForm"><h3>Footwear Enquiry</h3><p>Complete the details below to prepare your WhatsApp message.</p>
+<label for="buyer">Your name / Business name</label><input id="buyer" required placeholder="Name or shop name">
+<label for="phone">Your phone number</label><input id="phone" required placeholder="Phone number">
+<label for="category">Footwear category</label><select id="category"><option value="">Choose a category</option><option>Sneakers & Sports Shoes</option><option>Ladies Shoes</option><option>Mens Shoes</option><option>Childrens Shoes</option><option>Sandals & Slippers</option><option>Fashion & Occasion Shoes</option><option>Other footwear</option></select>
+<label for="sizes">Sizes required</label><input id="sizes" placeholder="e.g. sizes 38, 39, 40 or mixed sizes">
+<label for="quantity">Quantity / pairs</label><input id="quantity" placeholder="e.g. 12 pairs, mixed sizes">
+<label for="notes">Additional details</label><textarea id="notes" placeholder="Styles, colours or other requirements"></textarea>
+<button class="btn gold" type="submit">Prepare WhatsApp Enquiry</button><p>This is an enquiry only, not a confirmed order. Prices, stock and fulfilment must be agreed directly.</p></form>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow">Get in touch</div><h2 style="font-family:Georgia,serif;font-weight:500;font-size:42px">Let's Talk Footwear.</h2><p>Contact Judith Collections for footwear and bulk-order enquiries.</p></div><div class="contact-box"><p><strong>Location</strong><br>Suneka, Kisii County</p><p><strong>Phone / WhatsApp</strong><br>0795 135 765</p><a class="btn gold" href="https://wa.me/254795135765" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div></section>
+</main>
+<footer><b>Judith Collections · Private Concept Preview</b><br>Website concept by Bizflow Africa Digital Solutions.<br>Not an official website or endorsement by Judith Collections. Product photos are illustrative.</footer>
+<a class="float" href="https://wa.me/254795135765" target="_blank" rel="noopener">WhatsApp Enquiry</a>
+<script>
+function chooseCategory(category){document.getElementById('category').value=category;document.getElementById('bulk').scrollIntoView({behavior:'smooth'});}
+document.getElementById('orderForm').addEventListener('submit',function(event){event.preventDefault();const data={buyer:document.getElementById('buyer').value.trim(),phone:document.getElementById('phone').value.trim(),category:document.getElementById('category').value,sizes:document.getElementById('sizes').value.trim(),quantity:document.getElementById('quantity').value.trim(),notes:document.getElementById('notes').value.trim()};const message=['Hello Judith Collections. I would like to enquire about footwear.','Name / Business: '+data.buyer,'My phone: '+data.phone,'Category: '+(data.category||'Not specified'),'Sizes: '+(data.sizes||'Not specified'),'Quantity: '+(data.quantity||'Not specified'),'Details: '+(data.notes||'None')].join('\n');window.open('https://wa.me/254795135765?text='+encodeURIComponent(message),'_blank','noopener');});
+</script>
+</body></html>
